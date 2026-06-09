@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte | Soluções Sustentáveis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --dark-green: #0a251c; /* Fundo e textos principais */
+            --brand-green: #1f5f46; /* Tom institucional */
+            --accent-gold: #c3a469; /* Detalhes e sofisticação */
+            --bg-canvas: #faf9f6; /* Off-white premium estilo papel */
+            --muted-text: #5a6561;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--dark-green);
+            background-color: var(--bg-canvas);
+            line-height: 1.7;
+        }
+
+        /* Menu Minimalista */
+        .navbar {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 30px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            font-weight: 700;
+            font-size: 1.3rem;
+            letter-spacing: -1px;
+            color: var(--dark-green);
+            text-decoration: none;
+        }
+
+        .brand span {
+            color: var(--accent-gold);
+        }
+
+        .nav-links a {
+            color: var(--dark-green);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-left: 35px;
+            position: relative;
+            padding-bottom: 4px;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Seção de Entrada (Intro) */
+        .hero-section {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 80px 20px 120px 20px;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            line-height: 1.15;
+            letter-spacing: -2px;
+            margin-bottom: 25px;
+            color: var(--dark-green);
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            color: var(--muted-text);
+            margin-bottom: 35px;
+            font-weight: 300;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .btn-fill {
+            background-color: var(--brand-green);
+            color: white;
+            padding: 16px 36px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: background-color 0.2s;
+        }
+
+        .btn-fill:hover {
+            background-color: var(--dark-green);
+        }
+
+        /* Grid Informativo */
+        .features-bg {
+            background-color: #f0ede6;
+            padding: 100px 20px;
+        }
+
+        .features-container {
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .section-headline {
+            font-size: 2.2rem;
+            letter-spacing: -1px;
+            margin-bottom: 60px;
+            max-width: 600px;
+        }
+
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .feature-item {
+            border-left: 1px solid rgba(10, 37, 28, 0.1);
+            padding-left: 25px;
+        }
+
+        .feature-item h3 {
+            font-size: 1.25rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .feature-item p {
+            color: var(--muted-text);
+            font-size: 0.95rem;
+        }
+
+        /* Seção Contato */
+        .connect-section {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 120px 20px;
+            text-align: center;
+        }
+
+        .connect-box {
+            background-color: var(--dark-green);
+            color: white;
+            padding: 80px 40px;
+            border-radius: 12px;
+        }
+
+        .connect-box h2 {
+            font-size: 2.5rem;
+            letter-spacing: -1px;
+            margin-bottom: 20px;
+        }
+
+        .connect-box p {
+            color: #a3b8b0;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .email-link {
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Rodapé */
+        footer {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(10, 37, 28, 0.05);
+            display: flex;
+            justify-content: space-between;
+            color: var(--muted-text);
+            font-size: 0.85rem;
+        }
+
+        /* Ajustes Mobile */
+        @media (max-width: 900px) {
+            .hero-section {
+                grid-template-columns: 1fr;
+                padding: 40px 20px 80px 20px;
+                text-align: center;
+            }
+            .hero-text h1 { font-size: 2.5rem; }
+            .cta-group { justify-content: center; }
+            .grid-layout { grid-template-columns: 1fr; gap: 30px; }
+            footer { flex-direction: column; gap: 15px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="brand">Agro<span>Forte</span></a>
+        <div class="nav-links">
+            <a href="#proposito">Propósito</a>
+            <a href="#solucoes">Soluções</a>
+            <a href="#contato">Contato</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero-section" id="proposito">
+            <div class="hero-text">
+                <h1>A evolução sustentável do agronegócio.</h1>
+                <p>Desenvolvemos e aplicamos inteligência ecológica para otimizar a produção agrícola, garantindo a longevidade dos recursos naturais do planeta.</p>
+                <div class="cta-group">
+                    <a href="#solucoes" class="btn-fill">Descubra nossas soluções</a>
+                </div>
+            </div>
+            <div></div> </section>
+
+        <section class="features-bg" id="solucoes">
+            <div class="features-container">
+                <span class="label">O que fazemos</span>
+                <h2 class="section-headline">Equilíbrio exato entre alta performance no campo e preservação ambiental.</h2>
+                
+                <div class="grid-layout">
+                    <div class="feature-item">
+                        <h3>Mapeamento de Solo</h3>
+                        <p>Análise de dados estruturais da terra para rotatividade de culturas de forma orgânica e regenerativa.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Gestão Hídrica</h3>
+                        <p>Infraestrutura de gotejamento inteligente focada em zero desperdício nos períodos de irrigação.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Insumos Conscientes</h3>
+                        <p>Adoção de defensivos biológicos e monitoramento preciso para reduzir o impacto químico ambiental.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="connect-section" id="contato">
+            <div class="connect-box">
+                <h2>Vamos transformar o campo?</h2>
+                <p>Entre em contato com nossa equipe corporativa para consultorias e parcerias.</p>
+                <a href="mailto:contato@agroforte.exemplo.com" class="email-link">contato@agroforte.exemplo.com</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Agro Forte. Todos os direitos reservados.</p>
+        <p>Inovação para o Agronegócio Sustentável</p>
+    </footer>
+
+</body>
+</html>
